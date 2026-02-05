@@ -1,0 +1,36 @@
+body {
+    background: linear-gradient(to right, rgb(119, 55, 178), black);
+    font-family: Arial, sans-serif;
+}
+
+.todo-box {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+#tasklist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.task-text {
+    flex: 1;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: grey;
+}
+
+.btn-small {
+    padding: 5px 10px;
+    font-size: 14px;
+    margin-left: 8px;
+}
